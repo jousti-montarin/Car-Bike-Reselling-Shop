@@ -1,5 +1,27 @@
 # Car \& Bike Reselling Franchise Management System
 
+## Project documentation and UI screenshots
+
+- [Final project report (PDF)](docs/Project_Report.pdf)
+- [UI navigation diagram](docs/diagrams/UI_Navigation.png)
+- [SQL schema diagram](docs/diagrams/SQL_Schema.png)
+- [All system diagrams](docs/diagrams/)
+- [Application screenshots](docs/screenshots/)
+- [SQL Server database setup script](Database/CarBikeFranchiseDB.sql)
+
+### Login and customer vehicle browsing
+
+![Login screen](docs/screenshots/Login.png)
+
+![Browse vehicles](docs/screenshots/Browse_Vehicles.png)
+
+### Administration dashboards
+
+![Super admin dashboard](docs/screenshots/SuperAdmin_Dashboard.png)
+
+![Franchise admin dashboard](docs/screenshots/Franchise_Admin_Dashboard.png)
+
+
 > A complete desktop \*\*Franchise Management \& E-Commerce Reselling System\*\* built with \*\*C# Windows Forms (.NET 10)\*\*, \*\*ADO.NET (`Microsoft.Data.SqlClient`)\*\*, and \*\*Microsoft.Extensions.Configuration.Json\*\* / \*\*Microsoft SQL Server\*\*, architected with a clean \*\*3-Layer Architecture (UI → BLL → DAL)\*\* and pre-loaded with a realistic \*\*Bangladeshi Franchise Dataset\*\* (`Dhaka`, `Chattogram`, `Sylhet`).
 
 \---
